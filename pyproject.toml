@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgfs-mysql"
+version = "1.0.0"
+description = "mysql plugin for TG-FileStream"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "aiomysql"
+]
+
+[project.entry-points."tgfs.plugins"]
+mysql = "tgfs_mysql"
+
+[tool.setuptools]
+packages = ["tgfs_mysql"]
+
+[tool.setuptools.package-dir]
+tgfs_mysql = "."
+
+[tool.setuptools.package-data]
+tgfs_mysql = ["schema.sql"]
