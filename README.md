@@ -62,7 +62,7 @@ git clone https://github.com/SpringsFern/tgfs-mysql
 Install required dependency:
 
 ```sh
-pip3 install aiohttp-jinja2
+pip3 install aiomysql
 ```
 
 ---
